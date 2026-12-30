@@ -246,6 +246,8 @@ Vim小游戏： [vimgolf](https://www.vimgolf.com/)
 
 #### 3.1.3、Which-Key
 
+==补充：如何找到 idea 的 action ，打开 action，里面搜索 IdeaVim： Track Action IDS==
+
 [Whih-Key Plugin Homepage](https://plugins.jetbrains.com/plugin/15976-which-key)
 
 ![](https://plugins.jetbrains.com/files/15976/screenshot_fda92f2d-42de-42bc-b510-c1534db8efbf)
