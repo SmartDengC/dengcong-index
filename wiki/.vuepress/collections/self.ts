@@ -17,7 +17,7 @@ export default defineCollection({
           collapsed: false,
           items: [
             "project/Freqtrade 量化框架搭建记录",
-            "project/StockReview 市场日记搭建记录",
+            "project/MarketJournal 市场日记搭建记录",
             "project/SuperMew 个人知识库搭建记录",
             "project/Dengcong-OS 进化框架记录",
             "project/摄影小站建站记录",
